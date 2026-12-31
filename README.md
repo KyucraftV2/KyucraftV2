@@ -60,6 +60,18 @@ I like building tools that run for real: web apps, mobile apps, data pipelines, 
       <img src="https://img.shields.io/badge/-Docker-2496ed?style=flat-square&logo=docker&logoColor=white">
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>team of 5 · ⭐ 2</sup></h4>
+      Retro video game inspired by Donkey Kong, built in Java during my 2nd year of BUT Informatique.<br><br>
+      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>team project · ⭐ 4</sup></h4>
+      Semester 4 SAE: design of an ERP (PGI) for a games company, developed collaboratively with Git workflows.<br><br>
+      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
+    </td>
+  </tr>
 </table>
 
 ### 🛠️ Tech stack
@@ -99,6 +111,8 @@ J'aime construire des outils qui tournent pour de vrai : applis web, mobile, don
 | [🎬 **netflop**](https://github.com/KyucraftV2/netflop) | Hub de streaming auto-hébergé : chaque utilisateur a son propre Chrome distant (Neko, WebRTC), créé à la demande. | TypeScript |
 | [📈 **LSLVisualiser**](https://github.com/KyucraftV2/LSLVisualiser) | Application Android (Python, Toga) qui visualise les données d'un serveur LSL (Lab Streaming Layer). Réalisée pendant mon stage en laboratoire de recherche. | Python |
 | [📱 **projet_android**](https://github.com/KyucraftV2/projet_android) | KanaQuiz : application Android pour apprendre hiragana, katakana et kanji, avec quiz, grades et battles à deux. | Kotlin |
+| [🐨 **koala-rock**](https://github.com/RFRVR-IUT/koala-rock) ⭐ 2 | Jeu vidéo rétro inspiré de Donkey Kong, réalisé en équipe de 5 en 2e année de BUT Informatique. | Java |
+| [🎮 **cg-games-project**](https://github.com/SAE-IAMSI/cg-games-project) ⭐ 4 | SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en équipe avec un workflow Git. | Java, JavaFX, Python |
 | [🌐 **reiner.ovh**](https://reiner.ovh) | Mon portfolio bilingue, hébergé sur mon propre serveur. | Docker |
 
 ---
