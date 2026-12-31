@@ -34,6 +34,22 @@ I like building tools that run for real: web apps, data tools, and the server th
 - 💬 Ask me about: web stack, self-hosting
 - 📫 Reach me: [reiner.ovh](https://reiner.ovh) or LinkedIn
 
+### 🛠️ Tech stack
+<p>
+  <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/-Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/-React-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
+  <img src="https://img.shields.io/badge/-Next%2Ejs-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/-Node%2Ejs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/-PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/-SQLite-003b57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/-Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/-Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/-Bash-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+</p>
+
 ### 🚀 Featured projects
 <table>
   <tr>
@@ -50,18 +66,6 @@ I like building tools that run for real: web apps, data tools, and the server th
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/KyucraftV2/projet_android">📱 projet_android</a></h4>
-      KanaQuiz: Android app to learn hiragana, katakana and kanji with quizzes, grades and 2-player battles.<br><br>
-      <img src="https://img.shields.io/badge/-Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://reiner.ovh">🌐 reiner.ovh</a></h4>
-      My bilingual portfolio, hosted on my own server.<br><br>
-      <img src="https://img.shields.io/badge/-Docker-2496ed?style=flat-square&logo=docker&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>team of 5 · ⭐ 2</sup></h4>
       Retro video game inspired by Donkey Kong, built in Java during my 2nd year of BUT Informatique.<br><br>
       <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white">
@@ -72,24 +76,14 @@ I like building tools that run for real: web apps, data tools, and the server th
       <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top" colspan="2">
+      <h4><a href="https://reiner.ovh">🌐 reiner.ovh</a></h4>
+      My bilingual portfolio, hosted on my own server.<br><br>
+      <img src="https://img.shields.io/badge/-Docker-2496ed?style=flat-square&logo=docker&logoColor=white">
+    </td>
+  </tr>
 </table>
-
-### 🛠️ Tech stack
-<p>
-  <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/-Kotlin-7f52ff?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/-Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/-React-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
-  <img src="https://img.shields.io/badge/-Next%2Ejs-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/-Node%2Ejs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/-SQLite-003b57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/-Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/-Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/-Bash-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
-</p>
 
 ---
 
@@ -105,15 +99,56 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
 - 💬 Demande-moi : stack web, auto-hébergement
 - 📫 Me joindre : [reiner.ovh](https://reiner.ovh) ou LinkedIn
 
+### 🛠️ Technologies
+<p>
+  <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/-Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/-React-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
+  <img src="https://img.shields.io/badge/-Next%2Ejs-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/-Node%2Ejs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/-PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/-SQLite-003b57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/-Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/-Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/-Bash-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+</p>
+
 ### 🚀 Projets à la une
-| Projet | Description | Stack |
-|---|---|---|
-| [🎬 **netflop**](https://github.com/KyucraftV2/netflop) | Hub de streaming auto-hébergé : chaque utilisateur a son propre Chrome distant (Neko, WebRTC), créé à la demande. | TypeScript |
-| [📈 **LSLVisualiser**](https://github.com/KyucraftV2/LSLVisualiser) | Application Android (Python, Toga) qui visualise les données d'un serveur LSL (Lab Streaming Layer). Réalisée pendant mon stage en laboratoire de recherche. | Python |
-| [📱 **projet_android**](https://github.com/KyucraftV2/projet_android) | KanaQuiz : application Android pour apprendre hiragana, katakana et kanji, avec quiz, grades et battles à deux. | Kotlin |
-| [🐨 **koala-rock**](https://github.com/RFRVR-IUT/koala-rock) ⭐ 2 | Jeu vidéo rétro inspiré de Donkey Kong, réalisé en équipe de 5 en 2e année de BUT Informatique. | Java |
-| [🎮 **cg-games-project**](https://github.com/SAE-IAMSI/cg-games-project) ⭐ 4 | SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en 6 groupes. J'ai réalisé le **module de statistiques** : graphiques calculés en Python et exécutés depuis l'application Java via une surcouche Java/Python, y compris une fois empaquetée en JAR. | Java, JavaFX, Python |
-| [🌐 **reiner.ovh**](https://reiner.ovh) | Mon portfolio bilingue, hébergé sur mon propre serveur. | Docker |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/KyucraftV2/netflop">🎬 netflop</a></h4>
+      Hub de streaming auto-hébergé : chaque utilisateur a son propre Chrome distant (Neko, WebRTC), créé à la demande.<br><br>
+      <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/KyucraftV2/LSLVisualiser">📈 LSLVisualiser</a></h4>
+      Application Android (Python, Toga) qui visualise les données d'un serveur LSL (Lab Streaming Layer). Réalisée pendant mon stage en laboratoire de recherche.<br><br>
+      <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>équipe de 5 · ⭐ 2</sup></h4>
+      Jeu vidéo rétro inspiré de Donkey Kong, réalisé en Java en 2e année de BUT Informatique.<br><br>
+      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>projet d'équipe · ⭐ 4</sup></h4>
+      SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en 6 groupes. J'ai réalisé le <b>module de statistiques</b> : graphiques calculés en Python et exécutés depuis l'application Java via une surcouche Java/Python, y compris une fois empaquetée en JAR.<br><br>
+      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" colspan="2">
+      <h4><a href="https://reiner.ovh">🌐 reiner.ovh</a></h4>
+      Mon portfolio bilingue, hébergé sur mon propre serveur.<br><br>
+      <img src="https://img.shields.io/badge/-Docker-2496ed?style=flat-square&logo=docker&logoColor=white">
+    </td>
+  </tr>
+</table>
 
 ---
 
