@@ -68,7 +68,7 @@ I like building tools that run for real: web apps, mobile apps, data pipelines, 
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>team project · ⭐ 4</sup></h4>
-      Semester 4 SAE: design of an ERP (PGI) for a games company, developed collaboratively with Git workflows.<br><br>
+      Semester 4 SAE: design of an ERP (PGI) for a games company, built as a team of 6 groups. I built the <b>statistics module</b>: charts computed in Python and run from inside the Java app through a custom Java/Python bridge, even once packaged as a JAR.<br><br>
       <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
     </td>
   </tr>
@@ -112,7 +112,7 @@ J'aime construire des outils qui tournent pour de vrai : applis web, mobile, don
 | [📈 **LSLVisualiser**](https://github.com/KyucraftV2/LSLVisualiser) | Application Android (Python, Toga) qui visualise les données d'un serveur LSL (Lab Streaming Layer). Réalisée pendant mon stage en laboratoire de recherche. | Python |
 | [📱 **projet_android**](https://github.com/KyucraftV2/projet_android) | KanaQuiz : application Android pour apprendre hiragana, katakana et kanji, avec quiz, grades et battles à deux. | Kotlin |
 | [🐨 **koala-rock**](https://github.com/RFRVR-IUT/koala-rock) ⭐ 2 | Jeu vidéo rétro inspiré de Donkey Kong, réalisé en équipe de 5 en 2e année de BUT Informatique. | Java |
-| [🎮 **cg-games-project**](https://github.com/SAE-IAMSI/cg-games-project) ⭐ 4 | SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en équipe avec un workflow Git. | Java, JavaFX, Python |
+| [🎮 **cg-games-project**](https://github.com/SAE-IAMSI/cg-games-project) ⭐ 4 | SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en 6 groupes. J'ai réalisé le **module de statistiques** : graphiques calculés en Python et exécutés depuis l'application Java via une surcouche Java/Python, y compris une fois empaquetée en JAR. | Java, JavaFX, Python |
 | [🌐 **reiner.ovh**](https://reiner.ovh) | Mon portfolio bilingue, hébergé sur mon propre serveur. | Docker |
 
 ---
