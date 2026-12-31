@@ -106,14 +106,14 @@ J'aime construire des outils qui tournent pour de vrai : applis web, mobile, don
 ## 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KyucraftV2&show_icons=true&hide_border=true&bg_color=0d1117&title_color=0a84ff&icon_color=5e5ce6&text_color=c9d1d9" alt="Stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyucraftV2&layout=compact&hide_border=true&bg_color=0d1117&title_color=0a84ff&text_color=c9d1d9" alt="Top languages">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=KyucraftV2&show_icons=true&hide_border=true&bg_color=0d1117&title_color=0a84ff&icon_color=5e5ce6&text_color=c9d1d9" alt="Stats">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KyucraftV2&layout=compact&hide_border=true&bg_color=0d1117&title_color=0a84ff&text_color=c9d1d9" alt="Top languages">
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KyucraftV2&hide_border=true&background=0d1117&ring=0a84ff&fire=5e5ce6&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="Streak">
+  <img src="https://streak-stats.demolab.com/?user=KyucraftV2&hide_border=true&background=0d1117&ring=0a84ff&fire=5e5ce6&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="Streak">
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KyucraftV2&theme=onedark&no-frame=true&row=1&column=7" alt="Trophies">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KyucraftV2&bg_color=0d1117&color=c9d1d9&line=0a84ff&point=5e5ce6&area=true&hide_border=true" alt="Activity graph">
 </p>
 
 ## 🐍 Contributions
