@@ -19,7 +19,6 @@
   <a href="#english"><img src="https://img.shields.io/badge/-EN%20ENGLISH-1b0b3a?style=for-the-badge&labelColor=1b0b3a&color=00e5ff" alt="English"></a> <a href="#francais"><img src="https://img.shields.io/badge/-FR%20FRAN%C3%87AIS-1b0b3a?style=for-the-badge&labelColor=1b0b3a&color=ff2e88" alt="Français"></a>
 </p>
 
----
 
 <a id="english"></a>
 <p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-en.svg" alt="English" width="100%"></p>
@@ -28,7 +27,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/about-en.svg" alt="About" width="100%"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-stack-en.svg" alt="Stack" width="100%"></p>
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/-TypeScript-1b0b3a?style=for-the-badge&logo=typescript&logoColor=39ff14&labelColor=1b0b3a" alt="TypeScript">
   <img src="https://img.shields.io/badge/-Python-1b0b3a?style=for-the-badge&logo=python&logoColor=39ff14&labelColor=1b0b3a" alt="Python">
   <img src="https://img.shields.io/badge/-Java-1b0b3a?style=for-the-badge&logo=openjdk&logoColor=39ff14&labelColor=1b0b3a" alt="Java">
@@ -58,7 +57,6 @@
   </tr>
 </table>
 
----
 
 <a id="francais"></a>
 <p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-fr.svg" alt="Français" width="100%"></p>
@@ -67,7 +65,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/about-fr.svg" alt="About" width="100%"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-stack-fr.svg" alt="Stack" width="100%"></p>
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/-TypeScript-1b0b3a?style=for-the-badge&logo=typescript&logoColor=39ff14&labelColor=1b0b3a" alt="TypeScript">
   <img src="https://img.shields.io/badge/-Python-1b0b3a?style=for-the-badge&logo=python&logoColor=39ff14&labelColor=1b0b3a" alt="Python">
   <img src="https://img.shields.io/badge/-Java-1b0b3a?style=for-the-badge&logo=openjdk&logoColor=39ff14&labelColor=1b0b3a" alt="Java">
@@ -97,7 +95,6 @@
   </tr>
 </table>
 
----
 
 <p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-scores.svg" alt="High scores" width="100%"></p>
 
