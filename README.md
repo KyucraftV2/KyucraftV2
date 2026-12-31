@@ -67,12 +67,12 @@ I like building tools that run for real: web apps, data tools, and the server th
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>team of 5 · ⭐ 2</sup></h4>
-      Retro video game inspired by Donkey Kong, built in Java during my 2nd year of BUT Informatique.<br><br>
+      Retro video game inspired by Donkey Kong, built in Java/JavaFX during my 2nd year of BUT Informatique.<br><b>My part:</b> the player (movement, jump, lives), score and timer, death and victory screens, endless mode, character and enemy selection, accounts with best scores (classic and timed) and a ranking by department, plus the UML diagrams.<br><br>
       <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>team project · ⭐ 4</sup></h4>
-      Semester 4 SAE: design of an ERP (PGI) for a games company, built as a team of 6 groups. I built the <b>statistics module</b>: charts computed in Python and run from inside the Java app through a custom Java/Python bridge, even once packaged as a JAR.<br><br>
+      Semester 4 SAE: design of an ERP (PGI) for a games company, built as a team of 6 groups. <b>My part:</b> the whole <b>statistics module</b> (global, per game, per player, per tournament, top 10 departments, exportable charts). Charts are computed in Python and run from inside the Java app through a custom Java/Python bridge, even once packaged as a JAR.<br><br>
       <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
     </td>
   </tr>
@@ -132,12 +132,12 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>équipe de 5 · ⭐ 2</sup></h4>
-      Jeu vidéo rétro inspiré de Donkey Kong, réalisé en Java en 2e année de BUT Informatique.<br><br>
+      Jeu vidéo rétro inspiré de Donkey Kong, réalisé en Java/JavaFX en 2e année de BUT Informatique.<br><b>Ma part :</b> le joueur (déplacement, saut, vies), le score et le chrono, les écrans de défaite et de victoire, le mode infini, le choix du personnage et de l'ennemi, les comptes avec meilleurs scores (classique et chrono) et un classement par département, et les diagrammes UML.<br><br>
       <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>projet d'équipe · ⭐ 4</sup></h4>
-      SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en 6 groupes. J'ai réalisé le <b>module de statistiques</b> : graphiques calculés en Python et exécutés depuis l'application Java via une surcouche Java/Python, y compris une fois empaquetée en JAR.<br><br>
+      SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en 6 groupes. <b>Ma part :</b> tout le <b>module de statistiques</b> (global, par jeu, par joueur, par tournoi, top 10 des départements, graphiques exportables). Les graphiques sont calculés en Python et exécutés depuis l'application Java via une surcouche Java/Python, y compris une fois empaquetée en JAR.<br><br>
       <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
     </td>
   </tr>
