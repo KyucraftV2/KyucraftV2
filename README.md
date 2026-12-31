@@ -64,7 +64,19 @@ I like building tools that run for real: web apps, mobile apps, data pipelines, 
 
 ### 🛠️ Tech stack
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,java,rust,react,nextjs,nodejs,postgres,sqlite,docker,linux,bash,git,gitlab&perline=8" alt="Skills">
+  <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/-Kotlin-7f52ff?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/-Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/-React-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
+  <img src="https://img.shields.io/badge/-Next%2Ejs-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/-Node%2Ejs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/-PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/-SQLite-003b57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/-Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/-Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/-Bash-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
 </p>
 
 ---
