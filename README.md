@@ -10,42 +10,24 @@
 </p>
 
 <p align="center">
-  <a href="https://reiner.ovh"><img src="https://img.shields.io/badge/Portfolio-reiner.ovh-ff2e88?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/killian-reiner-a7a99222b"><img src="https://img.shields.io/badge/LinkedIn-Killian%20Reiner-00a3bf?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=KyucraftV2&label=Profile%20views&color=ff2e88&style=for-the-badge" alt="Views">
+  <a href="https://reiner.ovh"><img src="https://img.shields.io/badge/Portfolio-reiner.ovh-ff2e88?style=for-the-badge&logo=safari&logoColor=white&labelColor=1b0b3a" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/killian-reiner-a7a99222b"><img src="https://img.shields.io/badge/LinkedIn-Killian%20Reiner-00e5ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1b0b3a" alt="LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=KyucraftV2&label=Profile%20views&color=39ff14&labelColor=1b0b3a&style=for-the-badge" alt="Views">
 </p>
 
 <p align="center">
-  <b>🇬🇧 English</b> &nbsp;·&nbsp; <a href="#-français"><b>🇫🇷 Français</b></a>
+  <a href="#english"><img src="https://img.shields.io/badge/-EN%20ENGLISH-1b0b3a?style=for-the-badge&labelColor=1b0b3a&color=00e5ff" alt="English"></a> <a href="#francais"><img src="https://img.shields.io/badge/-FR%20FRAN%C3%87AIS-1b0b3a?style=for-the-badge&labelColor=1b0b3a&color=ff2e88" alt="Français"></a>
 </p>
 
 ---
 
-## 🇬🇧 English
+<a id="english"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-en.svg" alt="English" width="100%"></p>
 
-### 🕹️ PLAYER 1 · About me
-```text
-┌─────────────────────────────────────────┐
-│  NAME    : KILLIAN REINER               │
-│  CLASS   : ENGINEERING STUDENT          │
-│  GUILD   : ENSSAT (LANNION)             │
-│  MODE    : WORK-STUDY (ALTERNANCE)      │
-│  BASE    : HOME-BUILT VPS · DOCKER      │
-│  WEAPONS : TYPESCRIPT · PYTHON · JAVA   │
-│  QUEST   : SHIP THINGS THAT RUN FOR REAL│
-└─────────────────────────────────────────┘
-```
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-about-en.svg" alt="About" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/about-en.svg" alt="About" width="100%"></p>
 
-I'm a French engineering student at **ENSSAT** (Lannion), working alongside my studies as an apprentice.
-I like building tools that run for real: web apps, data tools, and the server that hosts all of it.
-
-- 🔭 Building **Netflop** (TypeScript) and **LSL Visualiser** (Python, LSL data streams)
-- 🖥️ Running my own VPS: Docker, Traefik, Authentik SSO, automated backups, monitoring and alerts
-- 🌱 Learning: Rust, system design, security
-- 💬 Ask me about: web stack, self-hosting
-- 📫 Reach me: [reiner.ovh](https://reiner.ovh) or LinkedIn
-
-### 🎒 INVENTORY · Tech stack
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-stack-en.svg" alt="Stack" width="100%"></p>
 <p>
   <img src="https://img.shields.io/badge/-TypeScript-1b0b3a?style=for-the-badge&logo=typescript&logoColor=39ff14&labelColor=1b0b3a" alt="TypeScript">
   <img src="https://img.shields.io/badge/-Python-1b0b3a?style=for-the-badge&logo=python&logoColor=39ff14&labelColor=1b0b3a" alt="Python">
@@ -61,7 +43,7 @@ I like building tools that run for real: web apps, data tools, and the server th
   <img src="https://img.shields.io/badge/-GitLab-1b0b3a?style=for-the-badge&logo=gitlab&logoColor=39ff14&labelColor=1b0b3a" alt="GitLab">
 </p>
 
-### 🏆 STAGES · Featured projects
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-projects-en.svg" alt="Projects" width="100%"></p>
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/KyucraftV2/netflop"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-netflop-en.svg" alt="netflop" width="100%"></a></td>
@@ -78,31 +60,13 @@ I like building tools that run for real: web apps, data tools, and the server th
 
 ---
 
-## 🇫🇷 Français
+<a id="francais"></a>
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-fr.svg" alt="Français" width="100%"></p>
 
-### 🕹️ JOUEUR 1 · À propos
-```text
-┌─────────────────────────────────────────┐
-│  NOM     : KILLIAN REINER               │
-│  CLASSE  : ÉTUDIANT INGÉNIEUR           │
-│  GUILDE  : ENSSAT (LANNION)             │
-│  MODE    : ALTERNANCE                   │
-│  BASE    : VPS PERSO · DOCKER           │
-│  ARMES   : TYPESCRIPT · PYTHON · JAVA   │
-│  QUÊTE   : CRÉER DES OUTILS QUI TOURNENT│
-└─────────────────────────────────────────┘
-```
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-about-fr.svg" alt="About" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/about-fr.svg" alt="About" width="100%"></p>
 
-Étudiant ingénieur à l'**ENSSAT** (Lannion), en alternance.
-J'aime construire des outils qui tournent pour de vrai : applis web, outils de données, et le serveur qui héberge le tout.
-
-- 🔭 Je développe **Netflop** (TypeScript) et **LSL Visualiser** (Python, flux de données LSL)
-- 🖥️ Je gère mon propre VPS : Docker, Traefik, SSO Authentik, sauvegardes automatiques, supervision et alertes
-- 🌱 J'apprends : Rust, architecture logicielle, sécurité
-- 💬 Demande-moi : stack web, auto-hébergement
-- 📫 Me joindre : [reiner.ovh](https://reiner.ovh) ou LinkedIn
-
-### 🎒 INVENTAIRE · Technologies
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-stack-fr.svg" alt="Stack" width="100%"></p>
 <p>
   <img src="https://img.shields.io/badge/-TypeScript-1b0b3a?style=for-the-badge&logo=typescript&logoColor=39ff14&labelColor=1b0b3a" alt="TypeScript">
   <img src="https://img.shields.io/badge/-Python-1b0b3a?style=for-the-badge&logo=python&logoColor=39ff14&labelColor=1b0b3a" alt="Python">
@@ -118,7 +82,7 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
   <img src="https://img.shields.io/badge/-GitLab-1b0b3a?style=for-the-badge&logo=gitlab&logoColor=39ff14&labelColor=1b0b3a" alt="GitLab">
 </p>
 
-### 🏆 NIVEAUX · Projets à la une
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-projects-fr.svg" alt="Projects" width="100%"></p>
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/KyucraftV2/netflop"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-netflop-fr.svg" alt="netflop" width="100%"></a></td>
@@ -135,7 +99,7 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
 
 ---
 
-## 👾 HIGH SCORES
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-scores.svg" alt="High scores" width="100%"></p>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=KyucraftV2&show_icons=true&hide_border=true&bg_color=0a0521&border_color=ff2e88&title_color=ffd23f&icon_color=39ff14&text_color=e8e6ff" alt="Stats">
@@ -148,7 +112,7 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=KyucraftV2&bg_color=0a0521&color=e8e6ff&line=ff2e88&point=39ff14&area=true&area_color=ff2e88&hide_border=false&border_color=ff2e88&title=ACTIVITY" alt="Activity graph">
 </p>
 
-## 🐍 SNAKE · Contributions
+<p align="center"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/h-snake.svg" alt="Snake" width="100%"></p>
 
 <!-- Généré par .github/workflows/snake.yml (Platane/snk), branche "output" -->
 <p align="center">

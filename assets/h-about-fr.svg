@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="900" height="48">
+<style>text{font-family:'Courier New',monospace;font-weight:700}@keyframes bl{50%{opacity:0}}.c{animation:bl 1s steps(1) infinite}</style>
+<rect width="900" height="48" fill="#0a0521"/><rect x="0" y="0" width="14" height="48" fill="#ff2e88"/><rect x="14" y="0" width="6" height="48" fill="#00e5ff"/>
+<text x="38" y="31" font-size="19" fill="#39ff14">▶</text><text x="64" y="31" font-size="19" fill="#ffd23f" letter-spacing="2">JOUEUR 1 · À PROPOS</text><text x="880" y="31" text-anchor="end" font-size="19" fill="#39ff14" class="c">▮</text>
+<line x1="0" y1="46" x2="900" y2="46" stroke="#ff2e88" stroke-width="3"/></svg>
