@@ -6,7 +6,7 @@
 <!-- Texte qui s'écrit tout seul (readme-typing-svg) -->
 <p align="center">
   <a href="https://reiner.ovh">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A84FF&center=true&vCenter=true&width=620&lines=Full-stack+%26+mobile+developer;Self-hosting+%26+DevOps+enthusiast;D%C3%A9veloppeur+web%2C+mobile+et+donn%C3%A9es;ENSSAT+%C2%B7+Lannion+%C2%B7+alternance" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A84FF&center=true&vCenter=true&width=620&lines=Full-stack+web+developer;Self-hosting+%26+DevOps+enthusiast;D%C3%A9veloppeur+web+et+donn%C3%A9es;ENSSAT+%C2%B7+Lannion+%C2%B7+alternance" alt="Typing SVG">
   </a>
 </p>
 
@@ -26,12 +26,12 @@
 
 ### 👋 About me
 I'm a French engineering student at **ENSSAT** (Lannion), working alongside my studies as an apprentice.
-I like building tools that run for real: web apps, mobile apps, data pipelines, and the server that hosts all of it.
+I like building tools that run for real: web apps, data tools, and the server that hosts all of it.
 
-- 🔭 Building **Netflop** (TypeScript) and **LSL Visualiser** (Python, Android, LSL data streams)
+- 🔭 Building **Netflop** (TypeScript) and **LSL Visualiser** (Python, LSL data streams)
 - 🖥️ Running my own VPS: Docker, Traefik, Authentik SSO, automated backups, monitoring and alerts
 - 🌱 Learning: Rust, system design, security
-- 💬 Ask me about: web stack, Android, self-hosting
+- 💬 Ask me about: web stack, self-hosting
 - 📫 Reach me: [reiner.ovh](https://reiner.ovh) or LinkedIn
 
 ### 🚀 Featured projects
@@ -97,12 +97,12 @@ I like building tools that run for real: web apps, mobile apps, data pipelines, 
 
 ### 👋 À propos
 Étudiant ingénieur à l'**ENSSAT** (Lannion), en alternance.
-J'aime construire des outils qui tournent pour de vrai : applis web, mobile, données, et le serveur qui héberge le tout.
+J'aime construire des outils qui tournent pour de vrai : applis web, outils de données, et le serveur qui héberge le tout.
 
-- 🔭 Je développe **Netflop** (TypeScript) et **LSL Visualiser** (Python, Android, flux de données LSL)
+- 🔭 Je développe **Netflop** (TypeScript) et **LSL Visualiser** (Python, flux de données LSL)
 - 🖥️ Je gère mon propre VPS : Docker, Traefik, SSO Authentik, sauvegardes automatiques, supervision et alertes
 - 🌱 J'apprends : Rust, architecture logicielle, sécurité
-- 💬 Demande-moi : stack web, Android, auto-hébergement
+- 💬 Demande-moi : stack web, auto-hébergement
 - 📫 Me joindre : [reiner.ovh](https://reiner.ovh) ou LinkedIn
 
 ### 🚀 Projets à la une
