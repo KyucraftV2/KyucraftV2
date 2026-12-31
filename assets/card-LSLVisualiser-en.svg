@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 177" width="440" height="177">
+<style>text{font-family:'Courier New',monospace;font-weight:700}.g{font-size:11px;fill:#00e5ff;letter-spacing:2px}.n{font-size:18px;fill:#ffd23f}.d{font-size:12px;fill:#e8e6ff}.s{font-size:13px;fill:#ffd23f}.t{font-size:11px;fill:#39ff14;letter-spacing:1px}
+@keyframes bl{50%{opacity:.25}}.b{animation:bl 1.2s steps(1) infinite}</style>
+<rect width="440" height="177" fill="#0a0521"/>
+<rect width="440" height="177" fill="#000" opacity=".12"/>
+<rect x="2" y="2" width="436" height="173" fill="none" stroke="#ff2e88" stroke-width="3"/>
+<rect x="8" y="8" width="424" height="161" fill="none" stroke="#ff2e88" stroke-width="1" opacity=".4"/>
+<text x="18" y="30" class="g">STAGE 2 <tspan class="b" fill="#39ff14">▮</tspan></text>
+<text x="18" y="58" class="n">LSLVisualiser</text>
+<text x="18" y="86" class="d">Android app that visualises Lab Streaming Layer data</text><text x="18" y="103" class="d">from a LSL server. Built during my internship in a</text><text x="18" y="120" class="d">research lab.</text>
+<line x1="18" y1="143" x2="422" y2="143" stroke="#1b0b3a" stroke-width="2"/>
+<text x="18" y="163" class="t">▶ PYTHON · TOGA · MATPLOTLIB</text></svg>

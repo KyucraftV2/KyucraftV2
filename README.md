@@ -47,52 +47,32 @@ I like building tools that run for real: web apps, data tools, and the server th
 
 ### 🎒 INVENTORY · Tech stack
 <p>
-  <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/-Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/-React-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
-  <img src="https://img.shields.io/badge/-Next%2Ejs-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/-Node%2Ejs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/-SQLite-003b57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/-Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/-Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/-Bash-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+  <img src="https://img.shields.io/badge/-TypeScript-1b0b3a?style=for-the-badge&logo=typescript&logoColor=39ff14&labelColor=1b0b3a" alt="TypeScript">
+  <img src="https://img.shields.io/badge/-Python-1b0b3a?style=for-the-badge&logo=python&logoColor=39ff14&labelColor=1b0b3a" alt="Python">
+  <img src="https://img.shields.io/badge/-Java-1b0b3a?style=for-the-badge&logo=openjdk&logoColor=39ff14&labelColor=1b0b3a" alt="Java">
+  <img src="https://img.shields.io/badge/-React-1b0b3a?style=for-the-badge&logo=react&logoColor=39ff14&labelColor=1b0b3a" alt="React">
+  <img src="https://img.shields.io/badge/-Next%2Ejs-1b0b3a?style=for-the-badge&logo=nextdotjs&logoColor=39ff14&labelColor=1b0b3a" alt="Next.js">
+  <img src="https://img.shields.io/badge/-Node%2Ejs-1b0b3a?style=for-the-badge&logo=nodedotjs&logoColor=39ff14&labelColor=1b0b3a" alt="Node.js">
+  <img src="https://img.shields.io/badge/-PostgreSQL-1b0b3a?style=for-the-badge&logo=postgresql&logoColor=39ff14&labelColor=1b0b3a" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/-SQLite-1b0b3a?style=for-the-badge&logo=sqlite&logoColor=39ff14&labelColor=1b0b3a" alt="SQLite">
+  <img src="https://img.shields.io/badge/-Docker-1b0b3a?style=for-the-badge&logo=docker&logoColor=39ff14&labelColor=1b0b3a" alt="Docker">
+  <img src="https://img.shields.io/badge/-Linux-1b0b3a?style=for-the-badge&logo=linux&logoColor=39ff14&labelColor=1b0b3a" alt="Linux">
+  <img src="https://img.shields.io/badge/-Bash-1b0b3a?style=for-the-badge&logo=gnubash&logoColor=39ff14&labelColor=1b0b3a" alt="Bash">
+  <img src="https://img.shields.io/badge/-GitLab-1b0b3a?style=for-the-badge&logo=gitlab&logoColor=39ff14&labelColor=1b0b3a" alt="GitLab">
 </p>
 
 ### 🏆 STAGES · Featured projects
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/KyucraftV2/netflop">🎬 netflop</a></h4>
-      Self-hosted streaming hub: each user gets their own remote Chrome (Neko, WebRTC) created on demand.<br><br>
-      <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/KyucraftV2/LSLVisualiser">📈 LSLVisualiser</a></h4>
-      Android app (Python, Toga) that visualises Lab Streaming Layer data from a LSL server. Built during my internship in a research lab.<br><br>
-      <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
-    </td>
+    <td width="50%" valign="top"><a href="https://github.com/KyucraftV2/netflop"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-netflop-en.svg" alt="netflop" width="100%"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/KyucraftV2/LSLVisualiser"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-LSLVisualiser-en.svg" alt="LSLVisualiser" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>team of 5 · ⭐ 2</sup></h4>
-      Retro video game inspired by Donkey Kong, built in Java/JavaFX during my 2nd year of BUT Informatique.<br><b>My part:</b> the player (movement, jump, lives), score and timer, death and victory screens, endless mode, character and enemy selection, accounts with best scores (classic and timed) and a ranking by department, plus the UML diagrams.<br><br>
-      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>team project · ⭐ 4</sup></h4>
-      Semester 4 SAE: design of an ERP (PGI) for a games company, built as a team of 6 groups. <b>My part:</b> the whole <b>statistics module</b> (global, per game, per player, per tournament, top 10 departments, exportable charts). Charts are computed in Python and run from inside the Java app through a custom Java/Python bridge, even once packaged as a JAR.<br><br>
-      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
-    </td>
+    <td width="50%" valign="top"><a href="https://github.com/RFRVR-IUT/koala-rock"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-koala-rock-en.svg" alt="koala-rock" width="100%"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/SAE-IAMSI/cg-games-project"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-cg-games-project-en.svg" alt="cg-games-project" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top" colspan="2">
-      <h4><a href="https://reiner.ovh">🌐 reiner.ovh</a></h4>
-      My bilingual portfolio, hosted on my own server.<br><br>
-      <img src="https://img.shields.io/badge/-Docker-2496ed?style=flat-square&logo=docker&logoColor=white">
-    </td>
+    <td colspan="2" valign="top"><a href="https://reiner.ovh"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-reiner-ovh-en.svg" alt="reiner.ovh" width="100%"></a></td>
   </tr>
 </table>
 
@@ -124,52 +104,32 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
 
 ### 🎒 INVENTAIRE · Technologies
 <p>
-  <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/-Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/-React-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
-  <img src="https://img.shields.io/badge/-Next%2Ejs-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/-Node%2Ejs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/-SQLite-003b57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/-Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/-Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/-Bash-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+  <img src="https://img.shields.io/badge/-TypeScript-1b0b3a?style=for-the-badge&logo=typescript&logoColor=39ff14&labelColor=1b0b3a" alt="TypeScript">
+  <img src="https://img.shields.io/badge/-Python-1b0b3a?style=for-the-badge&logo=python&logoColor=39ff14&labelColor=1b0b3a" alt="Python">
+  <img src="https://img.shields.io/badge/-Java-1b0b3a?style=for-the-badge&logo=openjdk&logoColor=39ff14&labelColor=1b0b3a" alt="Java">
+  <img src="https://img.shields.io/badge/-React-1b0b3a?style=for-the-badge&logo=react&logoColor=39ff14&labelColor=1b0b3a" alt="React">
+  <img src="https://img.shields.io/badge/-Next%2Ejs-1b0b3a?style=for-the-badge&logo=nextdotjs&logoColor=39ff14&labelColor=1b0b3a" alt="Next.js">
+  <img src="https://img.shields.io/badge/-Node%2Ejs-1b0b3a?style=for-the-badge&logo=nodedotjs&logoColor=39ff14&labelColor=1b0b3a" alt="Node.js">
+  <img src="https://img.shields.io/badge/-PostgreSQL-1b0b3a?style=for-the-badge&logo=postgresql&logoColor=39ff14&labelColor=1b0b3a" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/-SQLite-1b0b3a?style=for-the-badge&logo=sqlite&logoColor=39ff14&labelColor=1b0b3a" alt="SQLite">
+  <img src="https://img.shields.io/badge/-Docker-1b0b3a?style=for-the-badge&logo=docker&logoColor=39ff14&labelColor=1b0b3a" alt="Docker">
+  <img src="https://img.shields.io/badge/-Linux-1b0b3a?style=for-the-badge&logo=linux&logoColor=39ff14&labelColor=1b0b3a" alt="Linux">
+  <img src="https://img.shields.io/badge/-Bash-1b0b3a?style=for-the-badge&logo=gnubash&logoColor=39ff14&labelColor=1b0b3a" alt="Bash">
+  <img src="https://img.shields.io/badge/-GitLab-1b0b3a?style=for-the-badge&logo=gitlab&logoColor=39ff14&labelColor=1b0b3a" alt="GitLab">
 </p>
 
 ### 🏆 NIVEAUX · Projets à la une
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/KyucraftV2/netflop">🎬 netflop</a></h4>
-      Hub de streaming auto-hébergé : chaque utilisateur a son propre Chrome distant (Neko, WebRTC), créé à la demande.<br><br>
-      <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/KyucraftV2/LSLVisualiser">📈 LSLVisualiser</a></h4>
-      Application Android (Python, Toga) qui visualise les données d'un serveur LSL (Lab Streaming Layer). Réalisée pendant mon stage en laboratoire de recherche.<br><br>
-      <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
-    </td>
+    <td width="50%" valign="top"><a href="https://github.com/KyucraftV2/netflop"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-netflop-fr.svg" alt="netflop" width="100%"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/KyucraftV2/LSLVisualiser"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-LSLVisualiser-fr.svg" alt="LSLVisualiser" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>équipe de 5 · ⭐ 2</sup></h4>
-      Jeu vidéo rétro inspiré de Donkey Kong, réalisé en Java/JavaFX en 2e année de BUT Informatique.<br><b>Ma part :</b> le joueur (déplacement, saut, vies), le score et le chrono, les écrans de défaite et de victoire, le mode infini, le choix du personnage et de l'ennemi, les comptes avec meilleurs scores (classique et chrono) et un classement par département, et les diagrammes UML.<br><br>
-      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>projet d'équipe · ⭐ 4</sup></h4>
-      SAE semestre 4 : conception d'un PGI pour une entreprise de jeux, en 6 groupes. <b>Ma part :</b> tout le <b>module de statistiques</b> (global, par jeu, par joueur, par tournoi, top 10 des départements, graphiques exportables). Les graphiques sont calculés en Python et exécutés depuis l'application Java via une surcouche Java/Python, y compris une fois empaquetée en JAR.<br><br>
-      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square"> <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white">
-    </td>
+    <td width="50%" valign="top"><a href="https://github.com/RFRVR-IUT/koala-rock"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-koala-rock-fr.svg" alt="koala-rock" width="100%"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/SAE-IAMSI/cg-games-project"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-cg-games-project-fr.svg" alt="cg-games-project" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top" colspan="2">
-      <h4><a href="https://reiner.ovh">🌐 reiner.ovh</a></h4>
-      Mon portfolio bilingue, hébergé sur mon propre serveur.<br><br>
-      <img src="https://img.shields.io/badge/-Docker-2496ed?style=flat-square&logo=docker&logoColor=white">
-    </td>
+    <td colspan="2" valign="top"><a href="https://reiner.ovh"><img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/card-reiner-ovh-fr.svg" alt="reiner.ovh" width="100%"></a></td>
   </tr>
 </table>
 
@@ -178,14 +138,14 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
 ## 👾 HIGH SCORES
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=KyucraftV2&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff2e88&icon_color=39ff14&text_color=c9d1d9" alt="Stats">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KyucraftV2&layout=compact&hide_border=true&bg_color=0d1117&title_color=0a84ff&text_color=c9d1d9" alt="Top languages">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=KyucraftV2&show_icons=true&hide_border=true&bg_color=0a0521&border_color=ff2e88&title_color=ffd23f&icon_color=39ff14&text_color=e8e6ff" alt="Stats">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KyucraftV2&layout=compact&bg_color=0a0521&border_color=ff2e88&title_color=ffd23f&text_color=e8e6ff" alt="Top languages">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=KyucraftV2&hide_border=true&background=0d1117&ring=39ff14&fire=ff2e88&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="Streak">
+  <img src="https://streak-stats.demolab.com/?user=KyucraftV2&background=0A0521&border=FF2E88&stroke=1B0B3A&ring=39FF14&fire=FF2E88&currStreakLabel=39FF14&currStreakNum=FFFFFF&sideLabels=00E5FF&sideNums=FFFFFF&dates=FFD23F" alt="Streak">
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KyucraftV2&bg_color=0d1117&color=c9d1d9&line=ff2e88&point=39ff14&area=true&hide_border=true" alt="Activity graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KyucraftV2&bg_color=0a0521&color=e8e6ff&line=ff2e88&point=39ff14&area=true&area_color=ff2e88&hide_border=false&border_color=ff2e88&title=ACTIVITY" alt="Activity graph">
 </p>
 
 ## 🐍 SNAKE · Contributions
