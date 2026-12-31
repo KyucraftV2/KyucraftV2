@@ -106,7 +106,7 @@ I like building tools that run for real: web apps, data tools, and the server th
 │  NOM     : KILLIAN REINER               │
 │  CLASSE  : ÉTUDIANT INGÉNIEUR           │
 │  GUILDE  : ENSSAT (LANNION)             │
-│  MODE    : WORK-STUDY (ALTERNANCE)      │
+│  MODE    : ALTERNANCE                   │
 │  BASE    : VPS PERSO · DOCKER           │
 │  ARMES   : TYPESCRIPT · PYTHON · JAVA   │
 │  QUÊTE   : CRÉER DES OUTILS QUI TOURNENT│
