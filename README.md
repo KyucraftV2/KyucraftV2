@@ -68,7 +68,7 @@ I like building tools that run for real: web apps, data tools, and the server th
     <td width="50%" valign="top">
       <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>team of 5 · ⭐ 2</sup></h4>
       Retro video game inspired by Donkey Kong, built in Java during my 2nd year of BUT Informatique.<br><br>
-      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white">
+      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>team project · ⭐ 4</sup></h4>
@@ -133,7 +133,7 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
     <td width="50%" valign="top">
       <h4><a href="https://github.com/RFRVR-IUT/koala-rock">🐨 koala-rock</a> <sup>équipe de 5 · ⭐ 2</sup></h4>
       Jeu vidéo rétro inspiré de Donkey Kong, réalisé en Java en 2e année de BUT Informatique.<br><br>
-      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white">
+      <img src="https://img.shields.io/badge/-Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/-JavaFX-0a84ff?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/SAE-IAMSI/cg-games-project">🎮 cg-games-project</a> <sup>projet d'équipe · ⭐ 4</sup></h4>
