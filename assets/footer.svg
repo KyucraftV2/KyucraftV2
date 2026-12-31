@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90">
+<style>.t{font-family:'Courier New',monospace;font-weight:900}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.blink{animation:blink 1s steps(1) infinite}</style>
+<rect width="900" height="90" fill="#0a0521"/><rect width="900" height="90" fill="#000" opacity=".15"/>
+<text x="450" y="40" text-anchor="middle" class="t" font-size="26" fill="#ff2e88">THANKS FOR PLAYING</text>
+<text x="450" y="70" text-anchor="middle" class="t blink" font-size="16" fill="#ffd23f" letter-spacing="4">INSERT COIN TO CONTINUE · reiner.ovh</text>
+<rect x="3" y="3" width="894" height="84" fill="none" stroke="#00e5ff" stroke-width="3"/></svg>

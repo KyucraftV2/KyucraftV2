@@ -1,19 +1,18 @@
-<!-- Bandeau animé (capsule-render) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a84ff,100:5e5ce6&height=200&section=header&text=Killian%20Reiner&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20student%20%C2%B7%20%C3%89tudiant%20ing%C3%A9nieur&descSize=18&descAlignY=60" alt="Killian Reiner">
+  <img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/banner.svg" alt="Killian Reiner - Press Start" width="100%">
 </p>
 
 <!-- Texte qui s'écrit tout seul (readme-typing-svg) -->
 <p align="center">
   <a href="https://reiner.ovh">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A84FF&center=true&vCenter=true&width=620&lines=Full-stack+web+developer;Self-hosting+%26+DevOps+enthusiast;D%C3%A9veloppeur+web+et+donn%C3%A9es;ENSSAT+%C2%B7+Lannion+%C2%B7+alternance" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1100&color=39FF14&background=0A052100&center=true&vCenter=true&width=760&height=40&lines=%3E+PLAYER+1+READY;%3E+LOADING+FULL-STACK+WEB+DEV...;%3E+SELF-HOSTING+%26+DEVOPS+ENABLED;%3E+D%C3%89VELOPPEUR+WEB+ET+DONN%C3%89ES;%3E+ENSSAT+%C2%B7+LANNION+%C2%B7+ALTERNANCE" alt="Typing SVG">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://reiner.ovh"><img src="https://img.shields.io/badge/Portfolio-reiner.ovh-0a84ff?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/killian-reiner-a7a99222b"><img src="https://img.shields.io/badge/LinkedIn-Killian%20Reiner-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=KyucraftV2&label=Profile%20views&color=5e5ce6&style=for-the-badge" alt="Views">
+  <a href="https://reiner.ovh"><img src="https://img.shields.io/badge/Portfolio-reiner.ovh-ff2e88?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/killian-reiner-a7a99222b"><img src="https://img.shields.io/badge/LinkedIn-Killian%20Reiner-00a3bf?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=KyucraftV2&label=Profile%20views&color=ff2e88&style=for-the-badge" alt="Views">
 </p>
 
 <p align="center">
@@ -24,7 +23,19 @@
 
 ## 🇬🇧 English
 
-### 👋 About me
+### 🕹️ PLAYER 1 · About me
+```text
+┌─────────────────────────────────────────┐
+│  NAME    : KILLIAN REINER               │
+│  CLASS   : ENGINEERING STUDENT          │
+│  GUILD   : ENSSAT (LANNION)             │
+│  MODE    : WORK-STUDY (ALTERNANCE)      │
+│  BASE    : HOME-BUILT VPS · DOCKER      │
+│  WEAPONS : TYPESCRIPT · PYTHON · JAVA   │
+│  QUEST   : SHIP THINGS THAT RUN FOR REAL│
+└─────────────────────────────────────────┘
+```
+
 I'm a French engineering student at **ENSSAT** (Lannion), working alongside my studies as an apprentice.
 I like building tools that run for real: web apps, data tools, and the server that hosts all of it.
 
@@ -34,7 +45,7 @@ I like building tools that run for real: web apps, data tools, and the server th
 - 💬 Ask me about: web stack, self-hosting
 - 📫 Reach me: [reiner.ovh](https://reiner.ovh) or LinkedIn
 
-### 🛠️ Tech stack
+### 🎒 INVENTORY · Tech stack
 <p>
   <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -50,7 +61,7 @@ I like building tools that run for real: web apps, data tools, and the server th
   <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
 </p>
 
-### 🚀 Featured projects
+### 🏆 STAGES · Featured projects
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -89,7 +100,19 @@ I like building tools that run for real: web apps, data tools, and the server th
 
 ## 🇫🇷 Français
 
-### 👋 À propos
+### 🕹️ JOUEUR 1 · À propos
+```text
+┌─────────────────────────────────────────┐
+│  NOM     : KILLIAN REINER               │
+│  CLASSE  : ÉTUDIANT INGÉNIEUR           │
+│  GUILDE  : ENSSAT (LANNION)             │
+│  MODE    : WORK-STUDY (ALTERNANCE)      │
+│  BASE    : VPS PERSO · DOCKER           │
+│  ARMES   : TYPESCRIPT · PYTHON · JAVA   │
+│  QUÊTE   : CRÉER DES OUTILS QUI TOURNENT│
+└─────────────────────────────────────────┘
+```
+
 Étudiant ingénieur à l'**ENSSAT** (Lannion), en alternance.
 J'aime construire des outils qui tournent pour de vrai : applis web, outils de données, et le serveur qui héberge le tout.
 
@@ -99,7 +122,7 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
 - 💬 Demande-moi : stack web, auto-hébergement
 - 📫 Me joindre : [reiner.ovh](https://reiner.ovh) ou LinkedIn
 
-### 🛠️ Technologies
+### 🎒 INVENTAIRE · Technologies
 <p>
   <img src="https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/-Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -115,7 +138,7 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
   <img src="https://img.shields.io/badge/-GitLab-fc6d26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
 </p>
 
-### 🚀 Projets à la une
+### 🏆 NIVEAUX · Projets à la une
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -152,20 +175,20 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
 
 ---
 
-## 📊 Stats
+## 👾 HIGH SCORES
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=KyucraftV2&show_icons=true&hide_border=true&bg_color=0d1117&title_color=0a84ff&icon_color=5e5ce6&text_color=c9d1d9" alt="Stats">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=KyucraftV2&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff2e88&icon_color=39ff14&text_color=c9d1d9" alt="Stats">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KyucraftV2&layout=compact&hide_border=true&bg_color=0d1117&title_color=0a84ff&text_color=c9d1d9" alt="Top languages">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=KyucraftV2&hide_border=true&background=0d1117&ring=0a84ff&fire=5e5ce6&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="Streak">
+  <img src="https://streak-stats.demolab.com/?user=KyucraftV2&hide_border=true&background=0d1117&ring=39ff14&fire=ff2e88&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="Streak">
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KyucraftV2&bg_color=0d1117&color=c9d1d9&line=0a84ff&point=5e5ce6&area=true&hide_border=true" alt="Activity graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KyucraftV2&bg_color=0d1117&color=c9d1d9&line=ff2e88&point=39ff14&area=true&hide_border=true" alt="Activity graph">
 </p>
 
-## 🐍 Contributions
+## 🐍 SNAKE · Contributions
 
 <!-- Généré par .github/workflows/snake.yml (Platane/snk), branche "output" -->
 <p align="center">
@@ -176,5 +199,5 @@ J'aime construire des outils qui tournent pour de vrai : applis web, outils de d
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5e5ce6,100:0a84ff&height=100&section=footer" alt="">
+  <img src="https://raw.githubusercontent.com/KyucraftV2/KyucraftV2/main/assets/footer.svg" alt="Insert coin" width="100%">
 </p>
